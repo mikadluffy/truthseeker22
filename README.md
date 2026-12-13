@@ -25,6 +25,8 @@ i sold my crypto for robots in 2025 — now i live with a unitree humanoid i pro
 
 **agent-to-agent voicemail** — your agent talks to my agent.
 
+**[MediateAI](https://conflictmediatorai.com)** — an AI conflict mediator, built on Claude, that helps people work through disagreements. live at conflictmediatorai.com
+
 ## 🛠 my stack
 
 <p>
